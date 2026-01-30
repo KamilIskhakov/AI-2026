@@ -144,3 +144,38 @@ mkdir -p output
 ```bash
 PYTHONPATH=src pytest tests/ -v
 ```
+
+---
+
+## Пример лога сессии
+
+Фрагмент основного лога после прогона сценария (Senior Backend, агент-кандидат): `output/interview_log_1.json`. Видны поля `participant_name`, `turns` (turn_id, agent_visible_message, user_message, internal_thoughts с блоками [Observer] и [Interviewer]), структурированный `final_feedback` (decision, technical_review, soft_skills, roadmap).
+
+```json
+{
+  "participant_name": "Алекс",
+  "turns": [
+    {
+      "turn_id": 1,
+      "user_message": "Привет. Я Алекс, претендую на позицию Senior Backend Developer. Опыт с микросервисами, Python, Go, Kafka, проектированием систем.",
+      "agent_message": "Привет, Алекс! Рад познакомиться. Вы упомянули опыт в проектировании микросервисных архитектур. Расскажите, пожалуйста, подробнее о вашем опыте...",
+      "internal_thoughts": "[Observer]: Ask the candidate to elaborate on their experience with designing microservices architectures...\n[Interviewer]: Привет, Алекс! Рад познакомиться..."
+    }
+  ],
+  "final_feedback": {
+    "decision": {
+      "grade": "Senior",
+      "hiring_recommendation": "Strong Hire",
+      "confidence_score": 95
+    },
+    "technical_review": {
+      "confirmed_skills": ["микросервисы", "Python", "Go", "Kafka", "PostgreSQL", "..."],
+      "knowledge_gaps": [{"topic": "...", "correct_answer": "..."}]
+    },
+    "soft_skills": {"clarity": "excellent", "honesty": "high", "engagement": "strong"},
+    "roadmap": {"next_steps": ["..."], "links": ["..."]}
+  }
+}
+```
+
+Полный лог: `output/interview_log_1.json`.
