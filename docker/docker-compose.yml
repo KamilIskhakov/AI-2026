@@ -1,0 +1,21 @@
+# Multi-Agent Interview Coach: run 5 soft-skill scenarios in container (Toxic Senior, Memory Loss, Student Manipulator, Molchun, Crisis Manager).
+# API key: from .env (env_file) or pass when running: MISTRAL_API_KEY=xxx docker-compose run --rm coach
+# From project root:
+#   docker-compose -f docker/docker-compose.yml build
+#   docker-compose -f docker/docker-compose.yml run --rm coach
+# Logs: ./output/interview_log_scenario_*.json, ./output/interview_agents_thoughts_scenario_*.json
+
+services:
+  coach:
+    build:
+      context: ..
+      dockerfile: docker/Dockerfile
+    image: interview-coach
+    env_file: ../.env
+    environment:
+      - MISTRAL_BASE_URL=${MISTRAL_BASE_URL:-https://api.mistral.ai/v1}
+      - MISTRAL_MODEL=${MISTRAL_MODEL:-mistral-small-latest}
+    volumes:
+      - ../output:/app/output
+    stdin_open: true
+    tty: true

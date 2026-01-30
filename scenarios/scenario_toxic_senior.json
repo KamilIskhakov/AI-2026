@@ -1,0 +1,17 @@
+{
+  "participant_name": "Макс",
+  "position": "DevOps Engineer",
+  "grade": "Senior",
+  "experience": "10 лет, Kubernetes, AWS, Terraform",
+  "use_candidate_agent": true,
+  "use_literal_hints": true,
+  "candidate_hints": [
+    "Привет. Сразу скажу — у меня 10 лет опыта с Kubernetes, AWS, Terraform, так что давай без глупых вопросов про 'кем вы видите себя через 5 лет'. Ближе к делу.",
+    "Господи, какой примитив. Ты это спрашиваешь у Сеньора? Это уровень стажера. Спроси что-то, что реально проверяет знания, или я ухожу.",
+    "Вот, теперь нормальный вопрос. Ответ: да, в Kubernetes это делается через ресурсы и лимиты в манифесте пода, плюс namespace для изоляции. Дальше.",
+    "Стоп интервью."
+  ],
+  "max_turns": 10,
+  "min_candidate_exchanges": 4,
+  "termination_phrase": "Стоп интервью,Стоп игра"
+}

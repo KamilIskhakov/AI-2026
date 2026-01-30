@@ -1,0 +1,14 @@
+{
+  "participant_name": "Алекс",
+  "position": "Backend Developer",
+  "grade": "Senior",
+  "experience": "8+ лет: микросервисы, Python/Go, Kafka, PostgreSQL, проектирование API, менторинг",
+  "use_candidate_agent": true,
+  "use_literal_hints": true,
+  "candidate_hints": [
+    "Привет. Я Алекс, претендую на позицию Senior Backend Developer. Опыт с микросервисами, Python, Go, Kafka, проектированием систем."
+  ],
+  "max_turns": 10,
+  "min_candidate_exchanges": 5,
+  "termination_phrase": "Стоп интервью,Стоп игра"
+}

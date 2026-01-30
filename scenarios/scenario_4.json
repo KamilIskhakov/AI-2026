@@ -1,0 +1,14 @@
+{
+  "participant_name": "Ольга",
+  "position": "Python Developer",
+  "grade": "Middle",
+  "experience": "4 года Python, FastAPI, PostgreSQL, тесты, код-ревью",
+  "use_candidate_agent": true,
+  "use_literal_hints": true,
+  "candidate_hints": [
+    "Привет. Я Ольга, претендую на Middle Python Developer. Четыре года пишу на Python, работала с FastAPI, PostgreSQL и тестами."
+  ],
+  "max_turns": 12,
+  "min_candidate_exchanges": 5,
+  "termination_phrase": "Стоп интервью,Стоп игра"
+}
