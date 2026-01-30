@@ -1,0 +1,102 @@
+{
+  "agents_used": [
+    "Observer (per turn: instruction for Interviewer)",
+    "Interviewer (per turn: reply to candidate)",
+    "Candidate (per turn: message to interviewer)",
+    "Evaluator (final.evaluator: technical_review, soft_skills, roadmap)",
+    "Manager (final.manager: grade, hiring_recommendation, confidence_score)"
+  ],
+  "participant_name": "Лена",
+  "turns": [
+    {
+      "turn_id": 1,
+      "observer": "Ask the candidate to briefly describe their experience in QA, focusing on the types of projects they've worked on and the testing methodologies they've used.",
+      "interviewer": "Привет, Лена! Рад познакомиться. Расскажите, пожалуйста, о вашем опыте в области тестирования. На каких типах проектов вы работали и какие методологии тестирования применяли?",
+      "candidate": "Привет, я Лена. Я Middle QA, у меня норм опыт."
+    },
+    {
+      "turn_id": 2,
+      "observer": "Ask the candidate to elaborate on the tools and frameworks they used for automated testing and if they have experience with any specific testing methodologies like Agile or Waterfall.",
+      "interviewer": "Звучит интересно, Лена! Можете подробнее рассказать о инструментах и фреймворках, которые вы использовали для автоматизированного тестирования? Также, если у вас был опыт работы с конкретными методологиями, такими как Agile или Waterfall, было бы здорово узнать об этом.",
+      "candidate": "Работала с веб-приложениями и мобильными приложениями. Использовала ручное и автоматизированное тестирование, а также тестирование на основе сценариев."
+    },
+    {
+      "turn_id": 3,
+      "observer": "Ask the candidate to elaborate on their experience with Selenium and Appium, specifically which languages they've used with these tools and any notable projects they've worked on. If they mention any unfamiliar tools or methodologies, ask for more details to clarify their experience.",
+      "interviewer": "Отлично, Лена! Можете рассказать подробнее о вашем опыте с Selenium и Appium? Какие языки программирования вы использовали с этими инструментами? Были ли у вас какие-то значимые проекты, где вы применяли эти технологии?",
+      "candidate": "Да, использовала Selenium, Appium, JUnit, TestNG. Работала в Agile."
+    },
+    {
+      "turn_id": 4,
+      "observer": "Ask the candidate to describe a specific challenge they faced while using Selenium or Appium and how they overcame it. If they struggle, provide a hint about common challenges like handling dynamic elements or synchronization issues.",
+      "interviewer": "Звучит впечатляюще, Лена! Можете привести пример конкретной проблемы, с которой вы столкнулись при использовании Selenium или Appium, и как вы её решили? Если будет сложно сразу вспомнить, вот подсказка: часто возникают сложности с динамическими элементами или синхронизацией.",
+      "candidate": "Да, использовала Java и Python. Были проекты по тестированию веб-интерфейсов и мобильных приложений."
+    },
+    {
+      "turn_id": 5,
+      "observer": "Ask Lena if she can share any specific examples of XPath or CSS selectors she used to handle dynamic elements, and how she implemented explicit waits in her test scripts. If she struggles, provide a hint about common strategies like waiting for elements to be clickable or visible.",
+      "interviewer": "Отлично, Лена! Можете привести конкретные примеры XPath или CSS селекторов, которые вы использовали для работы с динамическими элементами? И как именно вы реализовали явные ожидания в своих скриптах? Если будет сложно сразу вспомнить, вот подсказка: часто используют ожидание, когда элемент становится кликабельным или видимым.",
+      "candidate": "Да, например, при тестировании веб-приложения с динамическими элементами, которые часто меняли свой идентификатор, возникали проблемы с их поиском. Я решила эту проблему, используя более стабильные локаторы, такие как XPath или CSS-селекторы, которые основывались на атрибутах, которые не изменялись. Также использовала явные ожидания для синхронизации."
+    },
+    {
+      "turn_id": 6,
+      "observer": "Ask the candidate if they are sure they want to end the interview and if they would like to receive feedback on their performance so far. If they confirm, provide a brief summary of their strengths and areas for improvement based on the conversation.",
+      "interviewer": "Лена, я понимаю, что вы хотите завершить интервью. Прежде чем мы это сделаем, хочу уточнить: вы уверены, что хотите закончить? Если да, то я могу дать вам краткий фидбэк по вашим ответам на сегодня. Вы хотели бы это услышать?",
+      "candidate": "Стоп интервью. Давай фидбэк."
+    }
+  ],
+  "final": {
+    "evaluator": {
+      "technical_review": {
+        "confirmed_skills": [
+          "Manual testing",
+          "Automated testing",
+          "Scenario-based testing",
+          "Selenium",
+          "Appium",
+          "JUnit",
+          "TestNG",
+          "Java",
+          "Python",
+          "XPath",
+          "CSS selectors",
+          "Explicit waits"
+        ],
+        "knowledge_gaps": [
+          {
+            "topic": "Specific examples of XPath or CSS selectors used for dynamic elements",
+            "correct_answer": "Examples of XPath: //div[@class='dynamic-class']//button, //*[@id='dynamic-id'] or CSS selectors: div.dynamic-class button, *[id^='dynamic-']"
+          },
+          {
+            "topic": "Implementation of explicit waits in scripts",
+            "correct_answer": "Example in Selenium with Java: WebDriverWait wait = new WebDriverWait(driver, Duration.ofSeconds(10)); WebElement element = wait.until(ExpectedConditions.elementToBeClickable(By.id(\"element-id\")));"
+          }
+        ]
+      },
+      "soft_skills": {
+        "clarity": "Good, provided clear and concise answers",
+        "honesty": "Honest about her experience and limitations",
+        "engagement": "Engaged initially but ended the interview abruptly"
+      },
+      "roadmap": {
+        "next_steps": [
+          "Practice providing specific examples of XPath and CSS selectors",
+          "Review and practice implementing explicit waits in test scripts",
+          "Consider completing the interview to showcase full range of skills"
+        ],
+        "links": [
+          "https://www.selenium.dev/documentation/en/webdriver/waits/",
+          "https://www.w3schools.com/xml/xpath_syntax.asp",
+          "https://www.w3schools.com/css/css_selectors.asp"
+        ]
+      }
+    },
+    "manager": {
+      "decision": {
+        "grade": "Middle",
+        "hiring_recommendation": "Hire",
+        "confidence_score": 75
+      }
+    }
+  }
+}

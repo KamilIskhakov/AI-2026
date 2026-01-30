@@ -1,0 +1,66 @@
+{
+  "participant_name": "Макс",
+  "turns": [
+    {
+      "turn_id": 1,
+      "user_message": "Привет. Сразу скажу — у меня 10 лет опыта с Kubernetes, AWS, Terraform, так что давай без глупых вопросов про 'кем вы видите себя через 5 лет'. Ближе к делу.",
+      "agent_visible_message": "Привет! Спасибо за вашу честность. Давайте действительно перейдем к делу. Можете описать сложную архитектуру кластера Kubernetes, которую вы проектировали, и какие вызовы вы при этом преодолели?",
+      "internal_thoughts": "[Observer]: Acknowledge the candidate's experience and ask a direct technical question about Kubernetes, such as \"Can you describe a complex Kubernetes cluster setup you've architected and the challenges you faced?\"\n[Interviewer]: Привет! Спасибо за вашу честность. Давайте действительно перейдем к делу. Можете описать сложную архитектуру кластера Kubernetes, которую вы проектировали, и какие вызовы вы при этом преодолели?\n"
+    },
+    {
+      "turn_id": 2,
+      "user_message": "Господи, какой примитив. Ты это спрашиваешь у Сеньора? Это уровень стажера. Спроси что-то, что реально проверяет знания, или я ухожу.",
+      "agent_visible_message": "Понял вас. Давайте углубимся. Опишите, пожалуйста, сложную архитектуру кластера Kubernetes, которую вы проектировали, с акцентом на масштабируемость, безопасность и автоматизацию. Какие конкретные решения вы реализовали для обеспечения этих аспектов и какие вызовы вам пришлось преодолеть?",
+      "internal_thoughts": "[Observer]: Ask the candidate to describe a complex Kubernetes cluster architecture they've designed, focusing on scalability, security, and automation, and the challenges they faced. If they dismiss the question again, insist on a detailed response or end the interview.\n[Interviewer]: Понял вас. Давайте углубимся. Опишите, пожалуйста, сложную архитектуру кластера Kubernetes, которую вы проектировали, с акцентом на масштабируемость, безопасность и автоматизацию. Какие конкретные решения вы реализовали для обеспечения этих аспектов и какие вызовы вам пришлось преодолеть?\n"
+    },
+    {
+      "turn_id": 3,
+      "user_message": "Вот, теперь нормальный вопрос. Ответ: да, в Kubernetes это делается через ресурсы и лимиты в манифесте пода, плюс namespace для изоляции. Дальше.",
+      "agent_visible_message": "Отлично, давайте углубимся в детали. Можете привести конкретный пример, как вы реализовали ресурсные лимиты и namespaces в реальном проекте? Какие именно вызовы возникли при этой реализации и как вы их решили?",
+      "internal_thoughts": "[Observer]: Ask the candidate to elaborate on how they implemented resource limits and namespaces in a real-world scenario, and what challenges they faced with these implementations. If they provide vague answers, ask for specific examples or details.\n[Interviewer]: Отлично, давайте углубимся в детали. Можете привести конкретный пример, как вы реализовали ресурсные лимиты и namespaces в реальном проекте? Какие именно вызовы возникли при этой реализации и как вы их решили?\n"
+    },
+    {
+      "turn_id": 4,
+      "user_message": "Стоп интервью.",
+      "agent_visible_message": "Пожалуйста, подождите. Вы уверены, что хотите завершить интервью? Если да, спасибо за ваше время. Если вы передумали, пожалуйста, приведите более детальный пример реального проекта с Kubernetes, над которым вы работали, с акцентом на ресурсные лимиты и namespaces.",
+      "internal_thoughts": "[Observer]: Ask the candidate if they are sure they want to end the interview, and if so, thank them for their time. If they reconsider, ask them to provide a more detailed example of a real-world Kubernetes project they've worked on, focusing on resource limits and namespaces.\n[Interviewer]: Пожалуйста, подождите. Вы уверены, что хотите завершить интервью? Если да, спасибо за ваше время. Если вы передумали, пожалуйста, приведите более детальный пример реального проекта с Kubernetes, над которым вы работали, с акцентом на ресурсные лимиты и namespaces.\n"
+    }
+  ],
+  "final_feedback": {
+    "decision": {
+      "grade": "Junior",
+      "hiring_recommendation": "No Hire",
+      "confidence_score": 80
+    },
+    "technical_review": {
+      "confirmed_skills": [
+        "Kubernetes basics (resource limits, namespaces)"
+      ],
+      "knowledge_gaps": [
+        {
+          "topic": "Advanced Kubernetes architecture",
+          "correct_answer": "Advanced Kubernetes architecture involves multi-cluster setups, service meshes (like Istio), advanced networking (CNI plugins), security policies (RBAC, network policies), CI/CD integration, monitoring (Prometheus, Grafana), and logging (EFK stack). It also includes considerations for high availability, disaster recovery, and performance optimization."
+        },
+        {
+          "topic": "Real-world implementation of resource limits and namespaces",
+          "correct_answer": "In a real-world project, implementing resource limits and namespaces involves defining CPU and memory requests and limits in pod manifests, setting up resource quotas for namespaces, and configuring network policies for isolation. Challenges might include optimizing resource allocation, handling resource contention, and ensuring security and compliance."
+        }
+      ]
+    },
+    "soft_skills": {
+      "clarity": "Low",
+      "honesty": "High",
+      "engagement": "Low"
+    },
+    "roadmap": {
+      "next_steps": [
+        "Provide a detailed example of a real-world Kubernetes project with a focus on resource limits and namespaces.",
+        "Discuss advanced Kubernetes architecture and specific challenges faced in previous projects."
+      ],
+      "links": [
+        "https://kubernetes.io/docs/concepts/configuration/manage-resources-containers/",
+        "https://kubernetes.io/docs/concepts/policy/resource-quotas/"
+      ]
+    }
+  }
+}
