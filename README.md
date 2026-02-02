@@ -79,7 +79,7 @@ pip install -e .
 Интерактивный режим (реплики вводит пользователь):
 
 ```bash
-PYTHONPATH=src python -m interview_coach --participant "Алекс" --position "Backend Developer" --grade "Junior" --experience "Django, SQL"
+PYTHONPATH=src python -m interview_coach --participant "Алекс" --position "Backend Developer" --grade "Middle" --experience "Django, SQL"
 ```
 
 Режим по сценарию (взаимодействие только через субагентов; агент-кандидат генерирует реплики):
